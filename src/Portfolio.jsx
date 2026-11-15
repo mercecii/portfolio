@@ -57,10 +57,13 @@ const roles = [
     end: "Present",
     current: true,
     points: [
-      "Owned frontend delivery end-to-end across multiple features, working directly with client stakeholders on requirements and timelines.",
-      "Primary owner of CI/CD workflows — build pipelines, PR validation, release processes — resolving pipeline failures during critical delivery windows.",
-      "Led modernization and stability initiatives across frontend codebases, including dependency upgrades that reduced production risk.",
-      "Acted as execution owner during escalations: build failures, security vulnerabilities, deployment blockers, with clear communication to client leadership.",
+      "Owned frontend delivery end-to-end for a financial-services platform, working directly with client stakeholders on requirements and timelines.",
+      "Primary owner of CI/CD workflows — build pipelines, PR validation, release processes — and led the migration of pipelines to a newer framework while resolving failures during critical delivery windows.",
+      "Designed an AI-assisted engineering knowledge system and reusable Copilot skills to standardize knowledge sharing; now being adopted beyond the original team.",
+      "Built Nx generators and automation tooling, including documentation publishing and code-quality reporting, that reduced manual effort and improved consistency across teams.",
+      "Led quality and engineering-excellence efforts: SonarQube coverage rollout, technical-debt reduction, and security remediation across multiple applications and repositories.",
+      "Designed and modernized a dual-stack end-to-end testing framework, and delivered major platform migrations including Nx and analytics-tag modernization.",
+      "Dependable owner during escalations — traced root causes of complex build, security, and deployment issues and shipped sustainable fixes, with clear communication to client leadership.",
     ],
   },
   {
@@ -347,7 +350,7 @@ export default function Portfolio() {
           {[
             { n: "6+", l: "Years in production systems" },
             { n: "35M+", l: "Users on systems owned" },
-            { n: "4", l: "Companies, zero gaps" },
+            { n: "4", l: "Companies across fintech, telecom & retail" },
             { n: "2020", l: "MCA, BIT Mesra" },
           ].map((m, i) => (
             <div
